@@ -9,3 +9,4 @@ node_modules/
 htmlcov/
 Thumbs.db
 .DS_Store
+db.sqlite3
